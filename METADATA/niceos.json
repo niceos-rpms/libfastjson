@@ -1,0 +1,104 @@
+{
+  "cpe_candidates": [
+    {
+      "confidence": 0.55,
+      "cpe": "cpe:2.3:a:rsyslog:libfastjson:*:*:*:*:*:*:*:*",
+      "reason": "github rsyslog/libfastjson"
+    },
+    {
+      "confidence": 0.15,
+      "cpe": "cpe:2.3:a:libfastjson:libfastjson:*:*:*:*:*:*:*:*",
+      "reason": "fallback package name"
+    }
+  ],
+  "dependencies_from_spec": {
+    "BuildRequires": [
+      "libtool"
+    ],
+    "Requires": [
+      "libfastjson = 1.2304.0-1"
+    ]
+  },
+  "generator": {
+    "name": "mkcore.py",
+    "vendor": "NiceSOFT",
+    "version": "4.0"
+  },
+  "identifiers": {
+    "purl_rpm": "pkg:rpm/libfastjson@1.2304.0-1"
+  },
+  "language_ecosystems": {
+    "pypi": {
+      "enabled": false,
+      "name": null,
+      "version": null
+    }
+  },
+  "last_diff_summary": {
+    "has_changes": false,
+    "sources_added": 0,
+    "sources_changed_same_name": 0,
+    "sources_removed": 0,
+    "spec_changed": false
+  },
+  "lock_sha256": "1254064ca2728f714a4d6d493f3914c5aa7c9563063a758be623bdd3b238fc37",
+  "metadata_format": 2,
+  "package_dir": "libfastjson",
+  "package_dir_policy": "spec-basename",
+  "paths": {
+    "change_report": "METADATA/change-report.json",
+    "extra_gost_manifest": "SOURCES/sources.extra.gost",
+    "extra_sha256_manifest": "SOURCES/sources.extra.sha256",
+    "gost_manifest": "SOURCES/sources.gost",
+    "grype": null,
+    "lock": "SOURCES/sources.lock.json",
+    "openvex": null,
+    "sbom": "SBOM/sbom.cdx.json",
+    "sha256_manifest": "SOURCES/sources.sha256",
+    "sources_dir": "SOURCES",
+    "spec": "SPECS/libfastjson.spec",
+    "trivy": null,
+    "vulns_summary": null
+  },
+  "sources": {
+    "items": [
+      {
+        "dst_name": "libfastjson-1.2304.0.tar.gz",
+        "gost12": "f2afdbd28489f083f4b8e267d6d600068f65be1fd4fd90c3242f38a61630a2da",
+        "index": 0,
+        "kind": "Source",
+        "pool_path": "libfastjson-1.2304.0.tar.gz",
+        "remote_url": null,
+        "sha256": "6c18848c75b179108429fc2818273551c68ffe6ddd5e414c20c071c844befbc1",
+        "size": 89477,
+        "token": "libfastjson-1.2304.0.tar.gz",
+        "wanted": "libfastjson-1.2304.0.tar.gz"
+      }
+    ],
+    "patches_total": 0,
+    "sources_total": 1,
+    "total": 1
+  },
+  "spec": {
+    "epoch": null,
+    "evr": "1.2304.0-1",
+    "gost12": "ca5b2801fb6263dabe6cb49cf29266f0dc711f603b817bbb575b17d374a6180a",
+    "license": "MIT",
+    "name_tag": "libfastjson",
+    "preprocessed_sha256": "3cdf1e1435788d539e11a4cf24413ce0e6b2ac34c91b2e9765ff5f999f8ff7a5",
+    "release": "1",
+    "sha256": "ada938a94e23c2a9b6d570c713ed7d069e5e685b18c399e18b7e4994d0f17c0b",
+    "summary": "Library for working with JSON",
+    "url": "https://github.com/rsyslog/libfastjson",
+    "version": "1.2304.0"
+  },
+  "upstream_hints": {
+    "github": [
+      "rsyslog/libfastjson"
+    ],
+    "gitlab": [],
+    "hosts": [
+      "github.com"
+    ]
+  }
+}

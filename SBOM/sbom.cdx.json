@@ -1,0 +1,118 @@
+{
+  "bomFormat": "CycloneDX",
+  "components": [
+    {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rsyslog/libfastjson"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libfastjson",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libfastjson"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2304.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ada938a94e23c2a9b6d570c713ed7d069e5e685b18c399e18b7e4994d0f17c0b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1254064ca2728f714a4d6d493f3914c5aa7c9563063a758be623bdd3b238fc37"
+        }
+      ],
+      "purl": "pkg:rpm/libfastjson@1.2304.0-1",
+      "type": "library",
+      "version": "1.2304.0-1"
+    },
+    {
+      "hashes": [
+        {
+          "alg": "SHA-256",
+          "content": "6c18848c75b179108429fc2818273551c68ffe6ddd5e414c20c071c844befbc1"
+        }
+      ],
+      "name": "libfastjson-1.2304.0.tar.gz",
+      "properties": [
+        {
+          "name": "niceos:source_kind",
+          "value": "Source"
+        },
+        {
+          "name": "niceos:source_index",
+          "value": "0"
+        },
+        {
+          "name": "niceos:source_token",
+          "value": "libfastjson-1.2304.0.tar.gz"
+        },
+        {
+          "name": "niceos:pool_path",
+          "value": "libfastjson-1.2304.0.tar.gz"
+        }
+      ],
+      "type": "file"
+    }
+  ],
+  "metadata": {
+    "component": {
+      "externalReferences": [
+        {
+          "type": "website",
+          "url": "https://github.com/rsyslog/libfastjson"
+        }
+      ],
+      "licenses": [
+        {
+          "license": {
+            "name": "MIT"
+          }
+        }
+      ],
+      "name": "libfastjson",
+      "properties": [
+        {
+          "name": "niceos:package_dir",
+          "value": "libfastjson"
+        },
+        {
+          "name": "niceos:evr",
+          "value": "1.2304.0-1"
+        },
+        {
+          "name": "niceos:spec_sha256",
+          "value": "ada938a94e23c2a9b6d570c713ed7d069e5e685b18c399e18b7e4994d0f17c0b"
+        },
+        {
+          "name": "niceos:lock_sha256",
+          "value": "1254064ca2728f714a4d6d493f3914c5aa7c9563063a758be623bdd3b238fc37"
+        }
+      ],
+      "purl": "pkg:rpm/libfastjson@1.2304.0-1",
+      "type": "library",
+      "version": "1.2304.0-1"
+    },
+    "tools": [
+      {
+        "name": "mkcore.py",
+        "vendor": "NiceSOFT",
+        "version": "4.0"
+      }
+    ]
+  },
+  "specVersion": "1.4",
+  "version": 1
+}
